@@ -1,0 +1,63 @@
+body {
+    background-color: #141414;
+    color: #ffffff;
+}
+
+.btn-netstream {
+    background-color: #e50914 !important;
+    border-color: #e50914 !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+.btn-netstream:hover {
+    background-color: #b00710 !important;
+    border-color: #b00710 !important;
+}
+
+.hero {
+    background: linear-gradient(to top, #141414 0%, rgba(20,20,20,0.4) 50%, #141414 100%), 
+                url('https://images.unsplash.com/photo-1604871000636-074fa5117945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    color: #fff;
+    padding: 120px 0;
+}
+
+.card {
+    background-color: #222;
+    color: #ffffff;
+    border: 1px solid #333;
+}
+
+.netstream-card {
+    transition: transform 0.3s;
+}
+
+.netstream-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(229, 9, 20, 0.3);
+}
+
+.card-header {
+    background-color: #000 !important;
+    border-bottom: 2px solid #e50914;
+    color: #fff !important;
+    font-weight: bold;
+}
+
+footer.bg-dark {
+    background-color: #000000 !important;
+    border-top: 1px solid #333;
+}
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1.5s forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
